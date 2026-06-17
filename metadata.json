@@ -1,0 +1,6 @@
+{
+  "name": "SK CSC Center",
+  "description": "Digital Service App - All-in-One Admin + Customer Platform for Common Services Centers",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
